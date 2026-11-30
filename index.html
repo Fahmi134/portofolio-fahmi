@@ -1,0 +1,766 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>FAHMI | Muhammad Hafizul Fahmi</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:wght@300;400;500;600;700&family=Barlow+Condensed:wght@400;600;700;800;900&family=Dancing+Script:wght@700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ═══════════════════════════════════════════
+       NAVBAR
+  ═══════════════════════════════════════════ -->
+  <nav id="navbar">
+    <div class="nav-logo">FAHMI<span class="red-dot">.</span></div>
+    <ul class="nav-links">
+      <li><a href="#experience" data-i18n="nav.experience">Pengalaman</a></li>
+      <li><a href="#projects" data-i18n="nav.works">Karya</a></li>
+      <li><a href="#project-iseng" data-i18n="nav.iseng">Project Iseng</a></li>
+      <li><a href="#about" data-i18n="nav.about">Tentang</a></li>
+      <li><a href="#skills" data-i18n="nav.skills">Keahlian</a></li>
+      <li><a href="#journey" data-i18n="nav.journey">Perjalanan</a></li>
+      <li><a href="#contact" data-i18n="nav.contact">Kontak</a></li>
+    </ul>
+    <div class="nav-right">
+      <button id="lang-toggle" class="lang-btn" title="Ganti Bahasa (ID / EN)" aria-label="Switch language">
+        <span class="lang-opt active" data-lang-opt="id">ID</span>
+        <span class="lang-sep">/</span>
+        <span class="lang-opt" data-lang-opt="en">EN</span>
+      </button>
+      <button id="music-toggle" class="music-btn" title="Putar / Jeda Musik" aria-label="Toggle background music">
+        <span class="eq-bars" aria-hidden="true"><i></i><i></i><i></i></span>
+        <span class="music-text">Musik</span>
+      </button>
+      <div class="nav-status">
+        <span class="status-dot"></span><span data-i18n="nav.available">Available</span>
+      </div>
+      <button id="mobile-menu-btn" class="mobile-menu-btn" aria-label="Buka menu navigasi" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- Background Music -->
+  <audio id="bg-music" src="bgm.mp3?v=2" loop autoplay preload="auto"></audio>
+
+  <!-- Mobile Nav Drawer -->
+  <div id="mobile-drawer" class="mobile-drawer" aria-hidden="true">
+    <a href="#experience" data-i18n="drawer.experience">01 · Pengalaman</a>
+    <a href="#projects" data-i18n="drawer.works">02 · Karya</a>
+    <a href="#project-iseng" data-i18n="drawer.iseng">03 · Project Iseng</a>
+    <a href="#about" data-i18n="drawer.about">04 · Tentang</a>
+    <a href="#skills" data-i18n="drawer.skills">05 · Keahlian</a>
+    <a href="#journey" data-i18n="drawer.journey">06 · Perjalanan</a>
+    <a href="#contact" data-i18n="drawer.contact">07 · Kontak</a>
+    <button id="drawer-lang-btn" class="drawer-lang-btn" type="button" data-i18n="drawer.lang">🌐 Switch to English (EN)</button>
+  </div>
+
+  <!-- ═══════════════════════════════════════════
+       HERO
+  ═══════════════════════════════════════════ -->
+  <section id="home" class="hero">
+    <div class="hero-grid">
+
+      <!-- Left -->
+      <div class="hero-left" data-animate>
+        <p class="hero-eyebrow">Muhammad Hafizul Fahmi — Fahmi</p>
+        <p class="hero-tagline" data-i18n-html="hero.tagline">
+          Berorientasi pada hasil.<br/>
+          Siap berkarya di dunia nyata.
+        </p>
+        <a href="#experience" class="btn-primary" data-i18n="hero.cta">Lihat Pengalaman →</a>
+        <div class="hero-meta">
+          <span class="meta-label" data-i18n="hero.location">📍 AMUNTAI · TANAH LAUT, KALIMANTAN SELATAN</span>
+        </div>
+        <div class="showreel-row">
+          <div class="play-icon">▶</div>
+          <span data-i18n="hero.major">D4 Teknologi Rekayasa Komputer &amp; Jaringan · Politala</span>
+        </div>
+      </div>
+
+      <!-- Center: Portrait -->
+      <div class="hero-center" data-animate>
+        <div class="portrait-wrapper">
+          <img src="foto-hafizul.jpg" alt="Muhammad Hafizul Fahmi" class="portrait-img" />
+          <div class="portrait-vignette"></div>
+          <div class="portrait-glow"></div>
+        </div>
+      </div>
+
+      <!-- Right: Stats -->
+      <div class="hero-right" data-animate>
+        <div class="stat-block">
+          <span class="stat-num">4<span class="red-dot">+</span></span>
+          <span class="stat-label" data-i18n="hero.stat1">Pengalaman Kerja</span>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="stat-block">
+          <span class="stat-num">2<span class="red-dot">+</span></span>
+          <span class="stat-label" data-i18n="hero.stat2">Bahasa Aktif (ID &amp; EN)</span>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="stat-block">
+          <span class="stat-num">5<span class="red-dot">+</span></span>
+          <span class="stat-label" data-i18n="hero.stat3">Keahlian Teknis &amp; Desain</span>
+        </div>
+        <div class="hero-label">PORTFOLIO · MUHAMMAD HAFIZUL FAHMI</div>
+      </div>
+    </div>
+
+    <!-- Scroll indicator -->
+    <div class="scroll-indicator">
+      <span>scroll</span>
+      <div class="scroll-line"></div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════════
+       SECTION 01 — PENGALAMAN KERJA
+  ═══════════════════════════════════════════ -->
+  <section id="experience" class="section-experience">
+    <div class="section-header" data-animate>
+      <div>
+        <div class="section-eyebrow">
+          <span class="section-num">01</span>
+          <span data-i18n="exp.eyebrow">/ PENGALAMAN KERJA</span>
+        </div>
+        <h2 class="section-title" data-i18n-html="exp.title">JEJAK<br/><span class="red-text">PENGALAMAN.</span></h2>
+      </div>
+      <a href="#contact" class="link-arrow" data-i18n="exp.link">Hubungi Fahmi →</a>
+    </div>
+
+    <div class="experience-grid" data-animate>
+      <article class="exp-card">
+        <div class="exp-top">
+          <span class="exp-num">01</span>
+          <span class="exp-role" data-i18n="exp.1.role">IT Support Intern</span>
+        </div>
+        <h3 class="exp-company" data-i18n="exp.1.company">Dinas Komunikasi dan Informasi Amuntai</h3>
+        <ul class="exp-list">
+          <li data-i18n="exp.1.b1">Menganalisis data dan memantau kinerja di lapangan</li>
+          <li data-i18n="exp.1.b2">Merancang pembuatan rencana anggaran belanja</li>
+          <li data-i18n="exp.1.b3">Memimpin pelaksanaan pembangunan</li>
+        </ul>
+      </article>
+
+      <article class="exp-card">
+        <div class="exp-top">
+          <span class="exp-num">02</span>
+          <span class="exp-role" data-i18n="exp.2.role">Computer Technician Intern</span>
+        </div>
+        <h3 class="exp-company" data-i18n="exp.2.company">LZ Computer Amuntai</h3>
+        <ul class="exp-list">
+          <li data-i18n="exp.2.b1">Membangun dan merancang gambar gudang penyimpanan</li>
+          <li data-i18n="exp.2.b2">Merancang pembuatan rencana anggaran belanja</li>
+        </ul>
+      </article>
+
+      <article class="exp-card">
+        <div class="exp-top">
+          <span class="exp-num">03</span>
+          <span class="exp-role" data-i18n="exp.3.role">Visual &amp; Media Production</span>
+        </div>
+        <h3 class="exp-company" data-i18n="exp.3.company">Freelance Fotografer &amp; Videographer</h3>
+        <ul class="exp-list">
+          <li data-i18n="exp.3.b1">Mendokumentasikan berbagai acara dan momen penting melalui foto dan video</li>
+          <li data-i18n="exp.3.b2">Mengolah materi visual dengan software desain dan penyuntingan</li>
+        </ul>
+      </article>
+
+      <article class="exp-card">
+        <div class="exp-top">
+          <span class="exp-num">04</span>
+          <span class="exp-role" data-i18n="exp.4.role">Staf Operasional</span>
+        </div>
+        <h3 class="exp-company" data-i18n="exp.4.company">Toko Madya Amuntai</h3>
+        <ul class="exp-list">
+          <li data-i18n="exp.4.b1">Mendukung kelancaran operasional harian toko dan pelayanan pelanggan</li>
+          <li data-i18n="exp.4.b2">Berkoordinasi dalam tim dengan ketelitian dan tanggung jawab penuh</li>
+        </ul>
+      </article>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════════
+       SECTION 02 — KARYA & FOKUS BIDANG
+  ═══════════════════════════════════════════ -->
+  <section id="projects" class="section-projects">
+    <div class="section-header" data-animate>
+      <div>
+        <div class="section-eyebrow">
+          <span class="section-num">02</span>
+          <span data-i18n="proj.eyebrow">/ FOKUS &amp; KARYA</span>
+        </div>
+        <h2 class="section-title" data-i18n-html="proj.title">KARYA YANG<br/><span class="red-text">BICARA.</span></h2>
+      </div>
+      <a href="#contact" class="link-arrow" data-i18n="proj.link">Diskusi proyek →</a>
+    </div>
+
+    <!-- Filter Bar -->
+    <div class="filter-bar" data-animate>
+      <button class="filter-btn active" data-filter="all" data-i18n="proj.f.all">Semua</button>
+      <button class="filter-btn" data-filter="it" data-i18n="proj.f.it">IT &amp; Jaringan</button>
+      <button class="filter-btn" data-filter="desain" data-i18n="proj.f.desain">Desain &amp; RAB</button>
+      <button class="filter-btn" data-filter="media" data-i18n="proj.f.media">Foto &amp; Video</button>
+      <button class="filter-btn" data-filter="ops" data-i18n="proj.f.ops">Operasional</button>
+    </div>
+
+    <!-- Project Cards Grid -->
+    <div class="projects-grid" data-animate>
+      <div class="project-card" data-category="it">
+        <div class="card-num">01</div>
+        <div class="card-img web-bg">
+          <div class="card-overlay">
+            <span class="card-icon">📊</span>
+          </div>
+        </div>
+        <div class="card-info">
+          <h3 data-i18n="proj.c1.title">ANALISIS DATA &amp; MONITORING</h3>
+          <p data-i18n="proj.c1.sub">IT Support · Diskominfo Amuntai</p>
+        </div>
+      </div>
+      <div class="project-card" data-category="desain">
+        <div class="card-num">02</div>
+        <div class="card-img mobile-bg">
+          <div class="card-overlay">
+            <span class="card-icon">📐</span>
+          </div>
+        </div>
+        <div class="card-info">
+          <h3 data-i18n="proj.c2.title">GAMBAR GUDANG PENYIMPANAN</h3>
+          <p data-i18n="proj.c2.sub">Desain &amp; Perancangan · LZ Computer</p>
+        </div>
+      </div>
+      <div class="project-card" data-category="desain">
+        <div class="card-num">03</div>
+        <div class="card-img db-bg">
+          <div class="card-overlay">
+            <span class="card-icon">🧾</span>
+          </div>
+        </div>
+        <div class="card-info">
+          <h3 data-i18n="proj.c3.title">RENCANA ANGGARAN BELANJA</h3>
+          <p data-i18n="proj.c3.sub">Perencanaan RAB · Diskominfo &amp; LZ</p>
+        </div>
+      </div>
+      <div class="project-card" data-category="media">
+        <div class="card-num">04</div>
+        <div class="card-img ui-bg">
+          <div class="card-overlay">
+            <span class="card-icon">📸</span>
+          </div>
+        </div>
+        <div class="card-info">
+          <h3 data-i18n="proj.c4.title">FOTOGRAFI &amp; VIDEOGRAFI</h3>
+          <p data-i18n="proj.c4.sub">Freelance Visual Production</p>
+        </div>
+      </div>
+      <div class="project-card" data-category="it">
+        <div class="card-num">05</div>
+        <div class="card-img iot-bg">
+          <div class="card-overlay">
+            <span class="card-icon">🖥️</span>
+          </div>
+        </div>
+        <div class="card-info">
+          <h3 data-i18n="proj.c5.title">TEKNISI &amp; JARINGAN KOMPUTER</h3>
+          <p data-i18n="proj.c5.sub">Hardware &amp; D4 TRKJ Politala</p>
+        </div>
+      </div>
+      <div class="project-card" data-category="ops">
+        <div class="card-num">06</div>
+        <div class="card-img web2-bg">
+          <div class="card-overlay">
+            <span class="card-icon">⚙️</span>
+          </div>
+        </div>
+        <div class="card-info">
+          <h3 data-i18n="proj.c6.title">KOORDINASI &amp; OPERASIONAL</h3>
+          <p data-i18n="proj.c6.sub">Pelaksanaan Lapangan &amp; Toko Madya</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- Featured Project -->
+    <div class="featured-project" data-animate>
+      <div class="featured-left">
+        <span class="feat-label" data-i18n="feat.label">PROFIL AKADEMIK &amp; PRAKTIK</span>
+        <h3 class="feat-title" data-i18n-html="feat.title">TEKNOLOGI<br/><span class="red-text">REKAYASA KOMPUTER</span><br/>&amp; JARINGAN</h3>
+        <p class="feat-desc" data-i18n="feat.desc">
+          Menggabungkan latar belakang D4 Teknologi Rekayasa Komputer dan Jaringan di Politeknik Negeri Tanah Laut
+          dengan pengalaman lapangan di bidang IT Support, teknisi komputer, desain, serta produksi visual.
+        </p>
+        <a href="#contact" class="btn-outline" data-i18n="feat.cta">Pelajari Lebih →</a>
+      </div>
+      <div class="featured-visual">
+        <div class="code-preview">
+          <div class="code-dots"><span></span><span></span><span></span></div>
+          <pre><code><span class="kw">const</span> <span class="fn">fahmiProfile</span> = () => {
+  <span class="kw">return</span> {
+    nickname: <span class="str">"Fahmi"</span>,
+    fullName: <span class="str">"Muhammad Hafizul Fahmi"</span>,
+    campus: <span class="str">"Politeknik Negeri Tanah Laut"</span>,
+    major: <span class="str">"D4 Teknologi Rekayasa Komputer &amp; Jaringan"</span>,
+    languages: [<span class="str">"Indonesia"</span>, <span class="str">"English"</span>],
+    status: <span class="str">"<span class="red-text">Available</span>"</span>
+  };
+};</code></pre>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════════
+       TECH STACK STRIP
+  ═══════════════════════════════════════════ -->
+  <div class="tech-strip" data-animate>
+    <div class="strip-label" data-i18n="strip.label">KOMPETENSI &amp; PENGALAMAN TERPADU.</div>
+    <div class="tech-scroll">
+      <div class="tech-items">
+        <span>IT Support</span><span>Computer Technician</span><span>Networking</span><span>Blender 3D</span>
+        <span>Data Analysis</span><span>RAB Planning</span><span>Design Software</span><span>Fotografi</span>
+        <span>Videografi</span><span>Operasional</span><span>Bahasa Indonesia</span><span>English</span><span>D4 TRKJ Politala</span>
+        <span>IT Support</span><span>Computer Technician</span><span>Networking</span><span>Blender 3D</span>
+        <span>Data Analysis</span><span>RAB Planning</span><span>Design Software</span><span>Fotografi</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- ═══════════════════════════════════════════
+       SECTION 03 — PROJECT ISENG
+  ═══════════════════════════════════════════ -->
+  <section id="project-iseng" class="section-iseng">
+    <div class="section-header" data-animate>
+      <div>
+        <div class="section-eyebrow">
+          <span class="section-num">03</span>
+          <span data-i18n="iseng.eyebrow">/ PROJECT ISENG</span>
+        </div>
+        <h2 class="section-title" data-i18n-html="iseng.title">PROJECT<br/><span class="red-text">ISENG.</span></h2>
+      </div>
+      <span class="link-arrow iseng-sub-note" data-i18n="iseng.note">Eksperimen seru, mini game &amp; 3D ✦</span>
+    </div>
+
+    <div class="iseng-grid" data-animate>
+      <!-- Project 1: Game 2.5 Web (Interactive & Clickable) -->
+      <a href="https://fahmi134.github.io/gameSimple/" target="_blank" rel="noopener noreferrer" class="iseng-card iseng-live" aria-label="Buka Project 1: Game 2.5 Web">
+        <div class="iseng-spotlight" aria-hidden="true"></div>
+        <div class="iseng-card-head">
+          <span class="iseng-num">01</span>
+          <span class="iseng-badge live"><i class="live-pulse"></i> <span data-i18n="iseng.p1.badge">LIVE · INTERAKTIF</span></span>
+        </div>
+
+        <div class="iseng-stage" aria-hidden="true">
+          <div class="stage-grid"></div>
+          <div class="stage-scanline"></div>
+          <div class="arcade-hud">
+            <span>2.5D WEB</span>
+            <span>READY</span>
+          </div>
+          <div class="arcade-arena">
+            <span class="orbit-ring r1"></span>
+            <span class="orbit-ring r2"></span>
+            <div class="arcade-core">
+              <span class="arcade-pad">🎮</span>
+            </div>
+            <span class="pixel-spark s1"></span>
+            <span class="pixel-spark s2"></span>
+            <span class="pixel-spark s3"></span>
+            <span class="pixel-spark s4"></span>
+          </div>
+          <div class="arcade-bars">
+            <i></i><i></i><i></i><i></i><i></i>
+          </div>
+        </div>
+
+        <div class="iseng-body">
+          <span class="iseng-kicker" data-i18n="iseng.p1.kicker">PROJECT 1 · WEB 2.5D MINI GAME</span>
+          <h3 class="iseng-title">Game 2.5 Web</h3>
+          <p class="iseng-desc" data-i18n="iseng.p1.desc">
+            Game 2.5D berbasis web yang interaktif — klik kartu ini untuk langsung meluncur dan memainkannya di browser.
+          </p>
+          <div class="iseng-footer">
+            <div class="iseng-tags">
+              <span>2.5D Web</span>
+              <span>Interactive</span>
+            </div>
+            <span class="iseng-cta"><span data-i18n="iseng.p1.cta">Mainkan Sekarang</span> <i class="cta-arrow">↗</i></span>
+          </div>
+        </div>
+      </a>
+
+      <!-- Project 2: Animator Blender (Interactive 3D Viewport & Clickable -> @fhmi_bluguk) -->
+      <a href="https://www.instagram.com/fhmi_bluguk/" target="_blank" rel="noopener noreferrer" class="iseng-card iseng-live iseng-blender" aria-label="Buka Project 2: Animator Blender (@fhmi_bluguk)">
+        <div class="iseng-spotlight" aria-hidden="true"></div>
+        <div class="iseng-card-head">
+          <span class="iseng-num">02</span>
+          <span class="iseng-badge blender"><i class="blender-pulse"></i> <span data-i18n="iseng.p2.badge">3D VIEWPORT · INTERAKTIF</span></span>
+        </div>
+
+        <div class="iseng-stage blender-stage" aria-hidden="true">
+          <div class="stage-grid blender-grid"></div>
+          <div class="blender-hud">
+            <span class="bhud-mode">OBJECT MODE · 3D</span>
+            <span class="bhud-fps">60 FPS</span>
+          </div>
+
+          <!-- 3D Axis Gizmo -->
+          <div class="axis-gizmo">
+            <span class="ax ax-x">X</span>
+            <span class="ax ax-y">Y</span>
+            <span class="ax ax-z">Z</span>
+          </div>
+
+          <!-- Interactive 3D Rotating Cube Mesh -->
+          <div class="blender-scene">
+            <div class="blender-cube">
+              <div class="cube-face cf-front"></div>
+              <div class="cube-face cf-back"></div>
+              <div class="cube-face cf-right"></div>
+              <div class="cube-face cf-left"></div>
+              <div class="cube-face cf-top"></div>
+              <div class="cube-face cf-bottom"></div>
+              <div class="cube-core"></div>
+            </div>
+            <span class="vertex-node vn1"></span>
+            <span class="vertex-node vn2"></span>
+            <span class="vertex-node vn3"></span>
+            <span class="vertex-node vn4"></span>
+          </div>
+
+          <!-- Blender Keyframe Timeline -->
+          <div class="blender-timeline">
+            <div class="tl-track">
+              <span class="kf k1">◆</span>
+              <span class="kf k2">◆</span>
+              <span class="kf k3">◆</span>
+              <span class="kf k4">◆</span>
+              <span class="tl-playhead"></span>
+            </div>
+            <div class="tl-frames">
+              <span>001</span><span>060</span><span>120</span><span>180</span><span>240</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="iseng-body">
+          <span class="iseng-kicker" data-i18n="iseng.p2.kicker">PROJECT 2 · 3D ANIMATION &amp; DESIGN</span>
+          <h3 class="iseng-title">Animator Blender</h3>
+          <p class="iseng-desc" data-i18n="iseng.p2.desc">
+            Eksplorasi animasi 3D, modeling, dan visual render di Blender. Klik kartu ini untuk melihat karya di Instagram @fhmi_bluguk.
+          </p>
+          <div class="iseng-footer">
+            <div class="iseng-tags">
+              <span>Blender 3D</span>
+              <span>3D Animation</span>
+            </div>
+            <span class="iseng-cta blender-cta"><span data-i18n="iseng.p2.cta">Lihat @fhmi_bluguk</span> <i class="cta-arrow">↗</i></span>
+          </div>
+        </div>
+      </a>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════════
+       ABOUT / SECTION 04
+  ═══════════════════════════════════════════ -->
+  <section id="about" class="section-about">
+    <div class="section-eyebrow" data-animate>
+      <span class="section-num">04</span>
+      <span data-i18n="about.eyebrow">/ TENTANG SAYA</span>
+    </div>
+    <div class="about-split" data-animate>
+      <div class="about-headline">
+        <h2 data-i18n-html="about.title">BERORIENTASI<br/>PADA <span class="red-text">HASIL.</span></h2>
+      </div>
+      <div class="about-bio">
+        <p data-i18n-html="about.p1">
+          Saya <strong>Muhammad Hafizul Fahmi</strong> (akrab disapa <strong>Fahmi</strong>),
+          Mahasiswa <strong>D4 Teknologi Rekayasa Komputer dan Jaringan</strong> dari
+          <strong>Politeknik Negeri Tanah Laut (POLITALA)</strong>.
+        </p>
+        <p data-i18n="about.p2">
+          Saya berpengalaman di berbagai acara dan bidang yang saya minati — mulai dari
+          magang IT Support di instansi pemerintahan, teknisi komputer, staf operasional,
+          desain &amp; animasi 3D Blender, hingga freelance fotografer dan videographer. Berorientasi pada hasil dan mampu
+          bekerja di bawah tekanan.
+        </p>
+        <div class="bio-facts">
+          <div class="bio-fact">
+            <small data-i18n="about.f1.label">TTL</small>
+            <span data-i18n="about.f1.val">Amuntai, 07 Mei 2008</span>
+          </div>
+          <div class="bio-fact">
+            <small data-i18n="about.f2.label">Jenis Kelamin</small>
+            <span data-i18n="about.f2.val">Laki-Laki</span>
+          </div>
+          <div class="bio-fact">
+            <small data-i18n="about.f3.label">Kewarganegaraan</small>
+            <span>Indonesia</span>
+          </div>
+          <div class="bio-fact">
+            <small data-i18n="about.f4.label">Domisili</small>
+            <span>Palampitan Hilir, Amuntai</span>
+          </div>
+        </div>
+        <div class="about-tags">
+          <span class="tag" data-i18n="about.t1">Berorientasi Hasil</span>
+          <span class="tag" data-i18n="about.t2">Tahan Tekanan</span>
+          <span class="tag">Indonesia &amp; English</span>
+          <span class="tag" data-i18n="about.t4">Software Desain &amp; 3D</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════════
+       SKILLS + PROCESS + MANIFESTO (3-COL)
+  ═══════════════════════════════════════════ -->
+  <section id="skills" class="section-triple">
+    <div class="triple-grid">
+
+      <!-- Left: Education & Skills -->
+      <div class="triple-col" data-animate>
+        <span class="col-label" data-i18n="skills.col1">PENDIDIKAN &amp; KEMAMPUAN</span>
+
+        <div class="edu-block">
+          <h4 class="block-title" data-i18n="skills.edu.title">PENDIDIKAN</h4>
+          <div class="edu-item">
+            <span class="edu-year red-text" data-i18n="skills.edu.y1">2026–Skrg</span>
+            <div>
+              <strong>Politeknik Negeri Tanah Laut</strong>
+              <p data-i18n="skills.edu.d1">D4 Teknologi Rekayasa Komputer dan Jaringan</p>
+            </div>
+          </div>
+          <div class="edu-item">
+            <span class="edu-year">2023–2026</span>
+            <div>
+              <strong>SMK Negeri 1 Amuntai</strong>
+              <p data-i18n="skills.edu.d2">Pendidikan Menengah Kejuruan</p>
+            </div>
+          </div>
+          <div class="edu-item">
+            <span class="edu-year">2020–2023</span>
+            <div>
+              <strong>MTsN 2 Hulu Sungai Utara</strong>
+              <p data-i18n="skills.edu.d3">Madrasah Tsanawiyah</p>
+            </div>
+          </div>
+          <div class="edu-item">
+            <span class="edu-year">2014–2020</span>
+            <div>
+              <strong>MI Ummul Qura</strong>
+              <p data-i18n="skills.edu.d4">Madrasah Ibtidaiyah</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="skills-block">
+          <h4 class="block-title" data-i18n="skills.sk.title">KEMAMPUAN</h4>
+          <div class="skill-pills">
+            <span class="pill" data-i18n="skills.p1">Bahasa Indonesia (Aktif)</span>
+            <span class="pill" data-i18n="skills.p2">Bahasa Inggris (Aktif)</span>
+            <span class="pill" data-i18n="skills.p3">Software Desain &amp; Blender 3D</span>
+            <span class="pill">IT Support</span>
+            <span class="pill" data-i18n="skills.p5">Teknisi Komputer</span>
+            <span class="pill" data-i18n="skills.p6">Rencana Anggaran Belanja</span>
+            <span class="pill" data-i18n="skills.p7">Fotografi &amp; Videografi</span>
+            <span class="pill" data-i18n="skills.p8">Operasional</span>
+          </div>
+          <div class="tech-badges">
+            <span class="badge badge-blue" title="Bahasa Indonesia">ID</span>
+            <span class="badge badge-cyan" title="English">EN</span>
+            <span class="badge badge-green" title="IT Support">IT</span>
+            <span class="badge badge-yellow" title="Desain &amp; 3D">3D</span>
+            <span class="badge badge-orange" title="Fotografi">FG</span>
+            <span class="badge badge-purple" title="Videografi">VD</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Middle: Process -->
+      <div class="triple-col" data-animate>
+        <span class="col-label" data-i18n="skills.col2">ALUR KERJA &amp; EKSEKUSI</span>
+        <div class="process-timeline">
+          <div class="process-item">
+            <span class="process-num">01</span>
+            <div class="process-content">
+              <h4 data-i18n="proc.1.t">ANALISIS DATA</h4>
+              <p data-i18n="proc.1.d">Mengumpulkan data lapangan, memantau kinerja, dan mengidentifikasi kebutuhan utama.</p>
+            </div>
+          </div>
+          <div class="process-item">
+            <span class="process-num">02</span>
+            <div class="process-content">
+              <h4 data-i18n="proc.2.t">PERENCANAAN &amp; RAB</h4>
+              <p data-i18n="proc.2.d">Menyusun rencana anggaran belanja dan rancangan teknis secara terstruktur.</p>
+            </div>
+          </div>
+          <div class="process-item">
+            <span class="process-num">03</span>
+            <div class="process-content">
+              <h4 data-i18n="proc.3.t">DESAIN &amp; KONSEP</h4>
+              <p data-i18n="proc.3.d">Membuat rancangan visual, gambar denah, animasi 3D, atau konsep produksi dengan software desain.</p>
+            </div>
+          </div>
+          <div class="process-item">
+            <span class="process-num">04</span>
+            <div class="process-content">
+              <h4 data-i18n="proc.4.t">PELAKSANAAN</h4>
+              <p data-i18n="proc.4.d">Memimpin dan mengeksekusi pekerjaan lapangan, instalasi teknis, atau dokumentasi acara.</p>
+            </div>
+          </div>
+          <div class="process-item">
+            <span class="process-num">05</span>
+            <div class="process-content">
+              <h4 data-i18n="proc.5.t">HASIL &amp; EVALUASI</h4>
+              <p data-i18n="proc.5.d">Memastikan kualitas akhir tercapai tepat waktu, rapi, dan siap digunakan.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Right: Manifesto Card -->
+      <div class="triple-col" data-animate>
+        <div class="manifesto-card">
+          <div class="manifesto-quote">
+            <p data-i18n="manifesto.quote">"Berorientasi pada hasil, adaptif di berbagai bidang, dan siap bekerja maksimal di bawah tekanan."</p>
+          </div>
+          <div class="manifesto-sig">
+            <span class="sig-text">Fahmi</span>
+          </div>
+          <div class="manifesto-star">✦</div>
+          <div class="manifesto-meta">
+            <span>Muhammad Hafizul Fahmi</span>
+            <span>D4 TRKJ · Politala · 2026</span>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════════
+       JOURNEY / SECTION 05
+  ═══════════════════════════════════════════ -->
+  <section id="journey" class="section-journey">
+    <div class="section-eyebrow" data-animate>
+      <span class="section-num">05</span>
+      <span data-i18n="journey.eyebrow">/ PERJALANAN</span>
+    </div>
+    <div class="journey-content" data-animate>
+      <h2 class="section-title" data-i18n-html="journey.title">PERJALANAN<br/><span class="red-text">FAHMI.</span></h2>
+
+      <div class="timeline">
+        <div class="tl-item">
+          <div class="tl-year red-text">2014–2020</div>
+          <div class="tl-dot"></div>
+          <div class="tl-body">
+            <h4>MI Ummul Qura</h4>
+            <p data-i18n="journey.1.d">Menempuh pendidikan dasar di Amuntai sekaligus menumbuhkan kedisiplinan dan ketertarikan pada hal-hal teknis dan kreatif.</p>
+          </div>
+        </div>
+        <div class="tl-item">
+          <div class="tl-year red-text">2020–2023</div>
+          <div class="tl-dot"></div>
+          <div class="tl-body">
+            <h4>MTsN 2 Hulu Sungai Utara</h4>
+            <p data-i18n="journey.2.d">Mengembangkan kemampuan komunikasi aktif dalam bahasa Indonesia dan Inggris serta ketertarikan pada desain dan teknologi.</p>
+          </div>
+        </div>
+        <div class="tl-item">
+          <div class="tl-year red-text">2023–2026</div>
+          <div class="tl-dot"></div>
+          <div class="tl-body">
+            <h4 data-i18n="journey.3.t">SMK Negeri 1 Amuntai &amp; Pengalaman Industri</h4>
+            <p data-i18n="journey.3.d">Memperoleh pengalaman langsung sebagai IT Support Intern di Dinas Komunikasi dan Informasi Amuntai, Computer Technician Intern di LZ Computer Amuntai, Staf Operasional di Toko Madya Amuntai, serta aktif sebagai Freelance Fotografer &amp; Videographer.</p>
+          </div>
+        </div>
+        <div class="tl-item">
+          <div class="tl-year red-text" data-i18n="journey.4.y">2026–Skrg</div>
+          <div class="tl-dot active"></div>
+          <div class="tl-body">
+            <h4>Politeknik Negeri Tanah Laut (POLITALA)</h4>
+            <p data-i18n="journey.4.d">Melanjutkan pendidikan di program D4 Teknologi Rekayasa Komputer dan Jaringan. Siap berkolaborasi, berkarya, dan memberikan kontribusi nyata.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════════
+       CONTACT / SECTION 06
+  ═══════════════════════════════════════════ -->
+  <section id="contact" class="section-contact">
+    <div class="section-eyebrow" data-animate>
+      <span class="section-num">06</span>
+      <span data-i18n="contact.eyebrow">/ KONTAK</span>
+    </div>
+    <div class="contact-content" data-animate>
+      <h2 class="contact-headline" data-i18n-html="contact.title">
+        MARI KITA<br/>
+        <span class="red-text">BERKOLABORASI.</span>
+      </h2>
+      <p class="contact-sub" data-i18n-html="contact.sub">
+        Butuh dukungan IT, teknisi komputer, desain &amp; animasi 3D, atau dokumentasi foto &amp; video?<br/>
+        Hubungi Fahmi — selalu terbuka untuk kolaborasi dan kesempatan baru.
+      </p>
+      <div class="contact-links">
+        <a href="https://wa.me/6285137010354" target="_blank" rel="noopener" class="contact-item">
+          <span class="ci-icon">☎</span>
+          <div>
+            <small data-i18n="contact.phone">TELEPON / WHATSAPP</small>
+            <span>+62 851-3701-0354</span>
+          </div>
+        </a>
+        <a href="mailto:hafizulfahmi987@gmail.com" class="contact-item">
+          <span class="ci-icon">✉</span>
+          <div>
+            <small>EMAIL</small>
+            <span>Hafizulfahmi987@gmail.com</span>
+          </div>
+        </a>
+        <a href="https://www.instagram.com/fhmi_bluguk/" target="_blank" rel="noopener" class="contact-item">
+          <span class="ci-icon">◈</span>
+          <div>
+            <small data-i18n="contact.ig">SOSIAL MEDIA / INSTAGRAM</small>
+            <span>@fhmi_bluguk</span>
+          </div>
+        </a>
+        <div class="contact-item contact-static">
+          <span class="ci-icon">📍</span>
+          <div>
+            <small data-i18n="contact.addr">ALAMAT</small>
+            <span data-i18n="contact.addrVal">Palampitan Hilir, Amuntai, Kalimantan Selatan</span>
+          </div>
+        </div>
+      </div>
+      <a href="mailto:hafizulfahmi987@gmail.com" class="btn-primary btn-large" data-i18n="contact.cta">Hubungi Fahmi →</a>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════════
+       FOOTER
+  ═══════════════════════════════════════════ -->
+  <footer>
+    <div class="footer-left">
+      <span class="nav-logo">FAHMI<span class="red-dot">.</span></span>
+      <p>Muhammad Hafizul Fahmi © 2026</p>
+    </div>
+    <div class="footer-center">
+      <p>Politeknik Negeri Tanah Laut</p>
+      <p data-i18n="footer.major">D4 Teknologi Rekayasa Komputer &amp; Jaringan</p>
+    </div>
+    <div class="footer-right">
+      <p>Amuntai · Tanah Laut</p>
+      <p data-i18n="footer.country">Kalimantan Selatan, Indonesia</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
